@@ -48,33 +48,28 @@ Provision and manage AWS cloud infrastructure using **Terraform** with automatio
 
 ## 🚀 Usage
 
-### 1️⃣ Clone Repository
-```bash
-git clone https://github.com/dilip8700/terraform-aws-vpc-ec2.git
-cd terraform-aws-vpc-ec2
-```
 
-### 2️⃣ Initialize Terraform
+### 1 Initialize Terraform
 ```bash
 terraform init
 ```
 
-### 3️⃣ Validate Configuration
+### 2 Validate Configuration
 ```bash
 terraform validate
 ```
 
-### 4️⃣ Plan Infrastructure
+### 3 Plan Infrastructure
 ```bash
 terraform plan
 ```
 
-### 5️⃣ Apply Configuration
+### 4 Apply Configuration
 ```bash
 terraform apply
 ```
 
-### 6️⃣ Destroy Infrastructure (Optional)
+### 5 Destroy Infrastructure (Optional)
 ```bash
 terraform destroy
 ```
