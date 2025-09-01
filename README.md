@@ -46,14 +46,6 @@ Provision and manage AWS cloud infrastructure using **Terraform** with automatio
 
 ---
 
-## 📋 Prerequisites
-- AWS account with programmatic access
-- AWS CLI configured (`aws configure`)
-- Terraform installed ([Download here](https://developer.hashicorp.com/terraform/downloads))
-- Git installed
-
----
-
 ## 🚀 Usage
 
 ### 1️⃣ Clone Repository
@@ -86,29 +78,3 @@ terraform apply
 ```bash
 terraform destroy
 ```
-
----
-
-## 📁 Project Structure
-```
-.
-├── main.tf            # Main resources
-├── variables.tf       # Variable definitions
-├── outputs.tf         # Output values
-├── provider.tf        # Provider configuration (AWS)
-├── backend.tf         # S3 remote backend configuration
-└── README.md          # Documentation
-```
-
----
-
-## 📌 Notes
-- Always use **remote state** (S3) for team collaboration.
-- Make changes in `.tf` files and run `terraform plan` before applying.
-- Keep your AWS credentials secure and never commit them to GitHub.
-
----
-
-## 📜 License
-This project is for educational purposes. Use at your own risk.
-# terraform-aws-nginx-server
