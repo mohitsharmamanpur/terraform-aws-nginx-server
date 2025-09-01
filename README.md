@@ -111,3 +111,4 @@ terraform destroy
 
 ## 📜 License
 This project is for educational purposes. Use at your own risk.
+# terraform-aws-nginx-server
